@@ -78,6 +78,36 @@ curl -X GET "http://localhost:8080/attendees?eventId=meeting-123"
 
 ## Transcript Management API
 
+### Get Transcript by URL(new)
+
+Retrieves meeting transcript information based on the meeting URL.
+
+**Endpoint:** `GET /transcript/by-url`
+
+**Query Parameters:**
+| Parameter | Type | Required | Description |
+|-----------|------|----------|-------------|
+| `url` | String | Yes | The meeting URL to search for transcripts |
+
+**Response Format:**
+```json
+{
+  "meetingList": [
+    {
+      "topic": "string",
+      "startTime": "string",
+      "endTime": "string",
+      "eventId": "string"
+    }
+  ],
+  "meetingDetails": {
+    "eventId": "string",
+    "transcript": "string"
+  }
+}
+
+```
+
 ### Get Transcript by URL
 
 Retrieves meeting transcript information based on the meeting URL.
