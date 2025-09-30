@@ -5,7 +5,7 @@ This document provides comprehensive API documentation for the PeakNote applicat
 
 ## Base URL
 ```
-http://localhost:8080
+http://api.peak-note.com
 ```
 
 ## Authentication
@@ -262,6 +262,6 @@ The Transcript API supports Cross-Origin Resource Sharing (CORS) with the follow
 
 ## Version Information
 
-- **API Version:** 1.0
+- **API Version:** 1.1
 - **Last Updated:** Current
 - **Framework:** Spring Boot 
